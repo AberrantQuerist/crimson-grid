@@ -1287,10 +1287,6 @@
 "kp" = (
 /turf/closed/wall/vampwall/rock,
 /area/vtm/outside/chicago/street/blackstone/north)
-"ks" = (
-/obj/machinery/light/prince/directional/north,
-/turf/open/floor/carpet/darkpack/purplegold,
-/area/vtm/outside/chinatown)
 "kt" = (
 /obj/structure/railing{
 	dir = 2
@@ -1333,7 +1329,6 @@
 /turf/open/floor/plating/sidewalkalt,
 /area/vtm/outside/chinatown)
 "kD" = (
-/obj/machinery/light/prince/directional/north,
 /obj/machinery/computer/arcade/battle{
 	dir = 8
 	},
@@ -1509,6 +1504,10 @@
 	dir = 6
 	},
 /turf/open/misc/grass,
+/area/vtm/outside/chinatown)
+"lV" = (
+/obj/machinery/light/prince/directional/east,
+/turf/open/floor/carpet/darkpack/purplegold,
 /area/vtm/outside/chinatown)
 "lW" = (
 /turf/closed/indestructible/the_matrix,
@@ -2534,6 +2533,11 @@
 	},
 /turf/open/floor/plating/sidewalk/poor,
 /area/vtm/outside/chicago)
+"sY" = (
+/obj/machinery/washing_machine,
+/obj/item/clothing/suit/vampire/dutch,
+/turf/open/floor/city/circled,
+/area/vtm/interior/shop)
 "sZ" = (
 /obj/effect/turf_decal/asphaltline{
 	dir = 8
@@ -3591,6 +3595,10 @@
 	},
 /turf/open/floor/plating/sidewalkalt,
 /area/vtm/outside/chinatown)
+"AZ" = (
+/obj/machinery/vending/cigarette/shelf,
+/turf/closed/wall/vampwall/brick_old,
+/area/vtm/outside/chicago)
 "Ba" = (
 /obj/effect/turf_decal/asphaltline,
 /turf/open/floor/plating/asphalt,
@@ -3672,6 +3680,11 @@
 	},
 /turf/open/floor/plating/asphalt,
 /area/vtm/outside/chicago/street/fifty_second)
+"BG" = (
+/obj/effect/decal/wallpaper/paper/fancy/red,
+/obj/machinery/vending/cigarette/shelf,
+/turf/closed/wall/vampwall/city,
+/area/vtm/outside/chinatown)
 "BH" = (
 /obj/item/paper{
 	name = "Don't actually elaborate on this it's just a construction site."
@@ -106149,8 +106162,8 @@ Uo
 Il
 pH
 co
-dK
-ks
+BG
+yr
 zG
 NO
 ZL
@@ -106964,7 +106977,7 @@ yr
 yr
 yr
 yr
-yr
+lV
 yr
 co
 Sh
@@ -110792,7 +110805,7 @@ kS
 AB
 Uo
 nC
-cP
+sY
 LV
 cP
 LV
@@ -174023,7 +174036,7 @@ qn
 qn
 nZ
 nZ
-nZ
+AZ
 iK
 iK
 LX
