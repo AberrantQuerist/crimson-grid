@@ -13,11 +13,16 @@
 /obj/structure/chair/sofa/booth_seat/right{
 	dir = 2
 	},
+/obj/structure/sign/poster/random/directional/north,
 /turf/open/floor/wood/smooth/old,
 /area/vtm/interior/anarch)
 "ah" = (
 /turf/open/floor/carpet/darkpack,
 /area/vtm/interior/anarch)
+"ai" = (
+/obj/structure/lattice/grate,
+/turf/open/water/vamp_sewer,
+/area/vtm/outside/chicago)
 "am" = (
 /obj/structure/platform/lowwall/bar/window,
 /turf/open/floor/plating/rough,
@@ -119,6 +124,17 @@
 /obj/structure/tire,
 /turf/open/misc/dirt,
 /area/vtm/outside/chicago)
+"bh" = (
+/obj/machinery/button/door{
+	id = 76;
+	name = "Garage Shutters Control";
+	pixel_y = 32;
+	pixel_x = -5
+	},
+/obj/effect/decal/cleanable/trash,
+/obj/item/kirbyplants/darkpack/random,
+/turf/open/floor/plating/asphalt,
+/area/vtm/interior/anarch/garage)
 "bk" = (
 /obj/effect/turf_decal/siding/grey{
 	dir = 2
@@ -282,6 +298,14 @@
 	},
 /turf/open/floor/plating/sidewalk/rich,
 /area/vtm/outside/chinatown)
+"cs" = (
+/obj/effect/decal/carpet{
+	icon_state = "rug_red";
+	pixel_x = 0;
+	pixel_y = -14
+	},
+/turf/open/floor/wood/smooth/old,
+/area/vtm/interior/anarch)
 "ct" = (
 /turf/open/floor/plating/sidewalk/old,
 /area/vtm/outside/chicago/street/fifty_first/central)
@@ -370,6 +394,10 @@
 	dir = 1
 	},
 /turf/open/floor/plating/roofwalk,
+/area/vtm/outside/chicago)
+"cT" = (
+/obj/effect/decal/cleanable/litter,
+/turf/open/floor/wood/old,
 /area/vtm/outside/chicago)
 "cU" = (
 /obj/effect/turf_decal/bordur{
@@ -688,13 +716,6 @@
 	},
 /turf/open/floor/carpet/darkpack/old/backrooms,
 /area/vtm/interior)
-"eQ" = (
-/obj/effect/turf_decal/bordur{
-	dir = 5
-	},
-/obj/effect/turf_decal/bordur,
-/turf/open/floor/plating/sidewalk,
-/area/vtm/outside/chicago/street/fifty_third/east)
 "eT" = (
 /obj/structure/chair/sofa/booth_seat/left{
 	dir = 1
@@ -706,6 +727,10 @@
 	dir = 4
 	},
 /turf/open/floor/wood/smooth/old,
+/area/vtm/outside/chicago)
+"eY" = (
+/obj/machinery/light/small/yellow/directional/north,
+/turf/open/floor/wood/old,
 /area/vtm/outside/chicago)
 "fc" = (
 /obj/effect/turf_decal/crosswalk{
@@ -799,6 +824,9 @@
 	},
 /turf/open/floor/plating/sidewalk/poor,
 /area/vtm/outside/chicago)
+"fA" = (
+/turf/open/floor/plating/canal,
+/area/vtm/outside/chicago)
 "fC" = (
 /obj/effect/turf_decal/siding/wideplating/dark{
 	dir = 2
@@ -890,6 +918,11 @@
 	},
 /turf/open/floor/plating/sidewalk,
 /area/vtm/outside/chicago/street/dorchester/north)
+"ga" = (
+/obj/structure/closet/cardboard,
+/obj/effect/decal/cleanable/garbage,
+/turf/open/floor/plating/sidewalk/poor,
+/area/vtm/outside/chicago)
 "gb" = (
 /obj/structure/railing{
 	dir = 2
@@ -897,6 +930,9 @@
 /obj/structure/table/wood,
 /obj/effect/turf_decal/siding/wood{
 	dir = 2
+	},
+/obj/underplate/stuff{
+	pixel_y = 8
 	},
 /turf/open/floor/wood/old,
 /area/vtm/outside/chicago)
@@ -923,6 +959,10 @@
 	},
 /obj/structure/table/wood,
 /obj/machinery/light/floor,
+/obj/item/reagent_containers/cup/glass/bottle/beer/vampire{
+	pixel_x = 7;
+	pixel_y = 12
+	},
 /turf/open/floor/wood/smooth/old,
 /area/vtm/interior/anarch)
 "gk" = (
@@ -1471,6 +1511,10 @@
 /obj/structure/table,
 /turf/open/floor/plating/rough,
 /area/vtm/interior/shop)
+"js" = (
+/obj/effect/spawner/random/stray_animal,
+/turf/open/floor/wood/old,
+/area/vtm/outside/chicago)
 "jw" = (
 /obj/structure/roofstuff/vent,
 /turf/open/floor/plating/roofwalk,
@@ -1566,6 +1610,15 @@
 /obj/effect/mapping_helpers/door/unlock,
 /turf/open/floor/plating/concrete,
 /area/vtm/outside/chicago)
+"jY" = (
+/obj/effect/turf_decal/siding/wood{
+	dir = 2
+	},
+/obj/structure/railing{
+	dir = 2
+	},
+/turf/open/floor/wood/old,
+/area/vtm/outside/chicago)
 "jZ" = (
 /turf/open/floor/plating/asphalt,
 /area/vtm/outside/chicago/street/dorchester/central)
@@ -1639,6 +1692,11 @@
 	},
 /turf/open/floor/plating/sidewalkalt,
 /area/vtm/outside/chinatown)
+"kz" = (
+/obj/structure/table,
+/obj/item/melee/vamp/tire,
+/turf/open/floor/plating/concrete,
+/area/vtm/interior/anarch/garage)
 "kA" = (
 /obj/effect/turf_decal/bordur{
 	dir = 4
@@ -1685,6 +1743,11 @@
 /obj/structure/vampfence/corner,
 /turf/open/floor/plating/sidewalk/poor,
 /area/vtm/outside/chicago)
+"kR" = (
+/obj/structure/table,
+/obj/machinery/light/small/yellow/directional/north,
+/turf/open/floor/plating/concrete,
+/area/vtm/interior/anarch/garage)
 "kS" = (
 /turf/open/floor/plating/asphalt,
 /area/vtm/outside/chicago/street/fifty_third/east)
@@ -2025,6 +2088,10 @@
 /obj/effect/decal/cleanable/generic,
 /turf/open/floor/plating/sidewalk/rich,
 /area/vtm/outside/chinatown)
+"mV" = (
+/obj/effect/spawner/random/trash/box,
+/turf/open/floor/wood/old,
+/area/vtm/outside/chicago)
 "mW" = (
 /obj/effect/turf_decal/bordur/corner,
 /turf/open/misc/grass/nosmooth,
@@ -2046,6 +2113,15 @@
 	},
 /turf/open/floor/plating/rough,
 /area/vtm/outside/chicago)
+"nf" = (
+/obj/structure/railing/corner/end{
+	dir = 4
+	},
+/obj/structure/railing/corner/end/flip{
+	dir = 4
+	},
+/turf/open/floor/plating/asphalt,
+/area/vtm/interior/anarch/garage)
 "nj" = (
 /obj/effect/turf_decal/asphaltline/alt{
 	pixel_x = -14;
@@ -2093,6 +2169,9 @@
 /obj/effect/mapping_helpers/door/autoname,
 /turf/open/floor/wood/smooth/old,
 /area/vtm/interior/anarch)
+"nu" = (
+/turf/closed/wall/vampwall/junk,
+/area/vtm/interior/anarch/garage)
 "nx" = (
 /obj/structure/vampfence,
 /obj/effect/turf_decal/asphaltline/alt{
@@ -2205,10 +2284,26 @@
 	},
 /turf/open/floor/plating/sidewalk/rich,
 /area/vtm/outside/chinatown)
+"ol" = (
+/obj/structure/table,
+/turf/open/floor/plating/concrete,
+/area/vtm/interior/anarch/garage)
 "on" = (
 /obj/structure/table/wood,
 /turf/open/floor/city/plating,
 /area/vtm/interior/taxi)
+"oo" = (
+/obj/structure/railing{
+	dir = 4
+	},
+/obj/effect/turf_decal/siding/wood{
+	dir = 4
+	},
+/obj/structure/chair/plastic/darkpack{
+	dir = 4
+	},
+/turf/open/floor/wood/old,
+/area/vtm/outside/chicago)
 "op" = (
 /obj/effect/decal/cleanable/cardboard,
 /turf/open/floor/plating/sidewalk/poor,
@@ -2301,6 +2396,9 @@
 /obj/effect/turf_decal/siding/wood{
 	dir = 6
 	},
+/obj/structure/chair/plastic/darkpack{
+	dir = 4
+	},
 /turf/open/floor/wood/old,
 /area/vtm/outside/chicago)
 "oR" = (
@@ -2319,6 +2417,10 @@
 	},
 /turf/open/floor/plating/sidewalkalt,
 /area/vtm/outside/chinatown)
+"oT" = (
+/obj/structure/fluff/beach_umbrella,
+/turf/open/floor/wood/old,
+/area/vtm/outside/chicago)
 "oU" = (
 /obj/structure/roadsign,
 /turf/open/floor/plating/sidewalk/old,
@@ -2612,6 +2714,10 @@
 	},
 /turf/open/misc/beach/vamp,
 /area/vtm/outside/chicago/lake)
+"qF" = (
+/obj/effect/turf_decal/bordur,
+/turf/open/floor/plating/concrete,
+/area/vtm/interior/anarch/garage)
 "qJ" = (
 /turf/open/floor/plating/sidewalk/poor,
 /area/vtm/outside/chicago)
@@ -2882,6 +2988,15 @@
 /obj/effect/landmark/navigate_destination,
 /turf/open/floor/plating/rough,
 /area/vtm/interior/anarch)
+"se" = (
+/obj/structure/vampdoor/wood,
+/obj/effect/mapping_helpers/door/lock_difficulty/six,
+/obj/effect/mapping_helpers/door/autoname,
+/obj/effect/mapping_helpers/door/access/anarch,
+/obj/effect/mapping_helpers/door/lock,
+/obj/effect/turf_decal/bordur,
+/turf/open/floor/plating/concrete,
+/area/vtm/interior/anarch/garage)
 "sf" = (
 /obj/effect/turf_decal/bordur{
 	dir = 4
@@ -2987,6 +3102,9 @@
 /obj/item/clothing/under/suit/checkered,
 /turf/open/floor/city/circled,
 /area/vtm/interior/shop)
+"sQ" = (
+/turf/open/floor/plating/concrete,
+/area/vtm/interior/anarch/garage)
 "sR" = (
 /obj/structure/table,
 /turf/open/floor/wood/old,
@@ -3047,6 +3165,14 @@
 	},
 /turf/open/floor/plating/asphalt,
 /area/vtm/outside/chicago/street/fifty_second/west)
+"tk" = (
+/obj/structure/lattice/grate,
+/obj/structure/vampfence/rich{
+	dir = 4;
+	name = "bars"
+	},
+/turf/open/water/vamp_sewer,
+/area/vtm/outside/chicago)
 "tl" = (
 /turf/closed/wall/vampwall/brick_old,
 /area/vtm/outside/chicago/hyde)
@@ -3235,6 +3361,10 @@
 	},
 /turf/open/floor/plating/sidewalk/poor,
 /area/vtm/outside/chicago)
+"ul" = (
+/obj/machinery/light/small/yellow/directional/south,
+/turf/open/floor/plating/concrete,
+/area/vtm/interior/anarch/garage)
 "um" = (
 /obj/structure/vampfence/rich{
 	dir = 4
@@ -3421,6 +3551,14 @@
 /obj/machinery/light/small/directional/south,
 /turf/open/floor/carpet/darkpack/old/backrooms,
 /area/vtm/interior)
+"vp" = (
+/obj/structure/table/wood,
+/obj/item/storage/box/drinkingglasses{
+	pixel_y = 14;
+	pixel_x = 0
+	},
+/turf/open/floor/carpet/darkpack/old,
+/area/vtm/interior/anarch)
 "vq" = (
 /turf/closed/wall/vampwall/market,
 /area/vtm/outside/chicago/washington)
@@ -3469,6 +3607,9 @@
 /obj/effect/spawner/random/stray_animal,
 /turf/open/floor/plating/sidewalk/rich,
 /area/vtm/outside/chinatown)
+"vH" = (
+/turf/open/floor/plating/asphalt,
+/area/vtm/interior/anarch/garage)
 "vI" = (
 /obj/structure/chair/office/darkpack/green{
 	dir = 4
@@ -3517,6 +3658,11 @@
 	},
 /turf/open/floor/plating/sidewalk/poor,
 /area/vtm/outside/chicago)
+"vW" = (
+/obj/effect/turf_decal/bordur,
+/obj/effect/decal/cleanable/trash/big,
+/turf/open/floor/plating/concrete,
+/area/vtm/interior/anarch/garage)
 "vY" = (
 /turf/closed/indestructible/the_matrix,
 /area/vtm/outside/chicago/street/fifty_second/west)
@@ -3762,6 +3908,7 @@
 /obj/structure/chair/sofa/booth_seat/left{
 	dir = 2
 	},
+/obj/machinery/status_display/evac/directional/north,
 /turf/open/floor/wood/smooth/old,
 /area/vtm/interior/anarch)
 "xB" = (
@@ -3923,6 +4070,11 @@
 /obj/effect/turf_decal/bordur,
 /turf/open/floor/plating/sidewalk,
 /area/vtm/outside/chicago/street/fifty_third/east)
+"yJ" = (
+/obj/structure/table,
+/obj/structure/sign/poster/random/directional/north,
+/turf/open/floor/plating/concrete,
+/area/vtm/interior/anarch/garage)
 "yO" = (
 /obj/effect/turf_decal/bordur/corner{
 	dir = 1
@@ -4138,15 +4290,31 @@
 	},
 /turf/open/misc/grass/nosmooth,
 /area/vtm/outside/chicago)
+"As" = (
+/obj/effect/decal/wallpaper/papers/three,
+/turf/closed/wall/vampwall/junk,
+/area/vtm/interior/anarch/garage)
 "At" = (
 /turf/closed/wall/vampwall/redbrick,
 /area/vtm/outside/chicago)
+"Av" = (
+/obj/item/kirbyplants/darkpack/random,
+/turf/open/floor/wood/smooth/old,
+/area/vtm/interior/anarch)
 "Aw" = (
 /turf/open/misc/grass/nosmooth,
 /area/vtm/outside/skatepark)
 "Ax" = (
 /turf/open/floor/plating/sidewalk,
 /area/vtm/outside/chicago/street/blackstone/north)
+"Az" = (
+/obj/structure/table,
+/obj/item/storage/toolbox/mechanical{
+	pixel_y = 8;
+	pixel_x = 0
+	},
+/turf/open/floor/plating/concrete,
+/area/vtm/interior/anarch/garage)
 "AB" = (
 /obj/effect/turf_decal/bordur{
 	dir = 1
@@ -4232,6 +4400,13 @@
 /obj/structure/roadsign/onewayleft,
 /turf/open/floor/plating/sidewalk/old,
 /area/vtm/outside/chicago/street/fifty_second)
+"Bh" = (
+/obj/darkpack_car/scooter{
+	dir = 8
+	},
+/obj/effect/turf_decal/bordur,
+/turf/open/floor/plating/concrete,
+/area/vtm/interior/anarch/garage)
 "Bi" = (
 /obj/effect/turf_decal/crosswalk{
 	dir = 8
@@ -4492,6 +4667,12 @@
 	},
 /turf/open/floor/wood/old,
 /area/vtm/outside/chicago)
+"CW" = (
+/obj/darkpack_car/scooter{
+	dir = 8
+	},
+/turf/open/floor/plating/grate,
+/area/vtm/interior/anarch/garage)
 "CX" = (
 /turf/open/floor/plating/rough,
 /area/vtm/outside/chicago)
@@ -4784,6 +4965,21 @@
 	},
 /turf/open/floor/plating/rough,
 /area/vtm/outside/chicago)
+"Ff" = (
+/obj/structure/railing/corner/end{
+	dir = 8
+	},
+/obj/structure/railing/corner/end/flip{
+	dir = 8
+	},
+/obj/effect/turf_decal/bordur{
+	dir = 9
+	},
+/obj/effect/turf_decal/bordur{
+	dir = 10
+	},
+/turf/open/floor/plating/concrete,
+/area/vtm/interior/anarch/garage)
 "Fk" = (
 /turf/open/floor/glass,
 /area/vtm/outside/chicago)
@@ -5037,6 +5233,18 @@
 /obj/structure/closet/crate/dumpster,
 /turf/open/floor/plating/sidewalk/poor,
 /area/vtm/outside/chicago)
+"Hl" = (
+/obj/structure/table,
+/obj/effect/turf_decal/bordur{
+	dir = 8
+	},
+/obj/item/wirecutters{
+	pixel_y = 6;
+	pixel_x = -3
+	},
+/obj/structure/extinguisher_cabinet/directional/north,
+/turf/open/floor/plating/concrete,
+/area/vtm/interior/anarch/garage)
 "Hm" = (
 /obj/structure/vampdoor/woodglass,
 /turf/open/floor/city/church,
@@ -5363,6 +5571,17 @@
 	},
 /turf/open/floor/plating/sidewalk,
 /area/vtm/outside/chicago/street/fifty_third/east)
+"Jq" = (
+/obj/structure/railing{
+	dir = 2
+	},
+/obj/structure/table/wood,
+/obj/effect/turf_decal/siding/wood{
+	dir = 2
+	},
+/obj/item/newspaper,
+/turf/open/floor/wood/old,
+/area/vtm/outside/chicago)
 "Ju" = (
 /obj/effect/turf_decal/siding/wood{
 	dir = 8
@@ -5406,6 +5625,9 @@
 /obj/effect/decal/wallpaper/papers/four,
 /turf/closed/wall/vampwall/bar,
 /area/vtm/interior/anarch)
+"JM" = (
+/turf/open/floor/wood/smooth/old,
+/area/vtm/interior)
 "JR" = (
 /obj/machinery/sprinkler,
 /turf/open/floor/city/circled/large,
@@ -5543,6 +5765,10 @@
 	},
 /turf/open/floor/wood/old,
 /area/vtm/outside/chicago)
+"KT" = (
+/obj/machinery/light/directional/west,
+/turf/open/floor/plating/asphalt,
+/area/vtm/interior/anarch/garage)
 "KU" = (
 /obj/structure/bed,
 /obj/effect/spawner/random/bedsheet,
@@ -5652,6 +5878,23 @@
 "LF" = (
 /turf/closed/wall/vampwall/rich,
 /area/vtm/interior/chicago/monorail)
+"LG" = (
+/obj/structure/railing{
+	dir = 2
+	},
+/obj/structure/railing{
+	dir = 1
+	},
+/obj/effect/turf_decal/bordur{
+	dir = 1
+	},
+/obj/effect/turf_decal/bordur{
+	dir = 2
+	},
+/turf/open/floor/iron/stairs{
+	dir = 8
+	},
+/area/vtm/interior/anarch/garage)
 "LL" = (
 /obj/effect/turf_decal/bordur,
 /turf/open/floor/plating/roofwalk,
@@ -5670,6 +5913,10 @@
 	color = "#FFD9C0"
 	},
 /area/vtm/interior/shop/pawnshop)
+"LP" = (
+/obj/effect/decal/cleanable/trash/books,
+/turf/open/floor/plating/concrete,
+/area/vtm/interior/anarch/garage)
 "LQ" = (
 /turf/closed/wall/vampwall/bar,
 /area/vtm/interior/anarch)
@@ -5733,6 +5980,15 @@
 	},
 /turf/open/floor/plating/roofwalk,
 /area/vtm/outside/chicago)
+"Mk" = (
+/obj/machinery/light/floor/lamppost/one{
+	dir = 1
+	},
+/obj/effect/turf_decal/bordur/corner{
+	dir = 1
+	},
+/turf/open/floor/plating/sidewalk,
+/area/vtm/outside/chicago/street/fifty_third/east)
 "Ml" = (
 /obj/structure/stairs/south,
 /turf/open/floor/wood/smooth/old,
@@ -5904,6 +6160,7 @@
 /area/vtm/outside/chicago/hyde)
 "NA" = (
 /obj/machinery/griddle,
+/obj/structure/sign/poster/random/directional/north,
 /turf/open/floor/plating/rough,
 /area/vtm/interior/anarch)
 "NB" = (
@@ -5912,6 +6169,12 @@
 	},
 /turf/open/floor/plating/asphalt,
 /area/vtm/outside/chicago/street/fifty_third/east)
+"NC" = (
+/obj/effect/turf_decal/bordur{
+	dir = 8
+	},
+/turf/open/floor/plating/concrete,
+/area/vtm/interior/anarch/garage)
 "NG" = (
 /obj/effect/turf_decal/asphaltline,
 /turf/open/floor/plating/asphalt,
@@ -6028,6 +6291,10 @@
 	},
 /turf/open/floor/city/plating_stone,
 /area/vtm/outside/chicago)
+"OB" = (
+/obj/effect/spawner/random/structure/closet_empty/crate/with_loot,
+/turf/open/floor/plating/concrete,
+/area/vtm/interior/anarch/garage)
 "OC" = (
 /turf/closed/indestructible/the_matrix,
 /area/vtm/outside/chicago/monorail)
@@ -6078,6 +6345,17 @@
 /obj/effect/decal/cleanable/litter,
 /turf/open/floor/plating/rough,
 /area/vtm/interior/anarch)
+"OV" = (
+/obj/structure/railing{
+	dir = 2
+	},
+/obj/structure/table/wood,
+/obj/effect/turf_decal/siding/wood{
+	dir = 2
+	},
+/obj/underplate,
+/turf/open/floor/wood/old,
+/area/vtm/outside/chicago)
 "OW" = (
 /obj/effect/turf_decal/asphaltline,
 /turf/open/floor/plating/asphalt,
@@ -6097,6 +6375,21 @@
 	},
 /turf/open/floor/wood/old,
 /area/vtm/outside/chicago)
+"Pa" = (
+/obj/structure/railing{
+	dir = 1
+	},
+/obj/structure/table/wood,
+/obj/item/reagent_containers/cup/glass/bottle/beer/vampire{
+	pixel_x = 8;
+	pixel_y = 6
+	},
+/turf/open/floor/wood/smooth/old,
+/area/vtm/interior/anarch)
+"Pb" = (
+/obj/effect/decal/wallpaper/papers/two,
+/turf/closed/wall/vampwall/junk,
+/area/vtm/interior/anarch/garage)
 "Pe" = (
 /obj/effect/turf_decal/asphaltline/alt{
 	dir = 8
@@ -6278,15 +6571,6 @@
 "Qm" = (
 /turf/open/openspace,
 /area/vtm/interior/chicago/monorail)
-"Qn" = (
-/obj/effect/turf_decal/bordur{
-	dir = 1
-	},
-/obj/effect/turf_decal/bordur{
-	dir = 10
-	},
-/turf/open/floor/plating/sidewalk,
-/area/vtm/outside/chicago/street/fifty_third/east)
 "Qp" = (
 /obj/structure/chair/wood/darkpack{
 	dir = 8
@@ -6328,6 +6612,7 @@
 /obj/effect/turf_decal/siding/wood/corner{
 	dir = 8
 	},
+/obj/effect/decal/cleanable/litter,
 /turf/open/floor/wood/old,
 /area/vtm/outside/chicago)
 "QA" = (
@@ -6379,6 +6664,9 @@
 	},
 /turf/open/floor/plating/sidewalk,
 /area/vtm/outside/chicago/street/fifty_third/east)
+"Rf" = (
+/turf/open/water/vamp_sewer,
+/area/vtm/outside/chicago)
 "Rh" = (
 /turf/open/floor/plating/sidewalk/poor,
 /area/vtm/outside/chicago/street/fifty_second/west)
@@ -6428,6 +6716,10 @@
 /obj/structure/chair/stool/bar/darkpack/red,
 /turf/open/floor/carpet/darkpack,
 /area/vtm/interior/anarch)
+"RE" = (
+/obj/effect/decal/cleanable/litter,
+/turf/open/floor/plating/sidewalk,
+/area/vtm/outside/chicago)
 "RH" = (
 /turf/open/floor/plating/asphalt,
 /area/vtm/outside/chicago/street/blackstone/central)
@@ -6441,20 +6733,15 @@
 /obj/structure/closet/secure_closet/personal/cabinet,
 /turf/open/floor/carpet/darkpack/bluegold,
 /area/vtm/outside/chicago)
-"RR" = (
-/obj/effect/turf_decal/bordur{
-	dir = 5
-	},
-/obj/effect/turf_decal/bordur{
-	dir = 10
-	},
-/turf/open/floor/plating/sidewalk,
-/area/vtm/outside/chicago/street/fifty_third/east)
 "RS" = (
 /obj/structure/railing{
 	dir = 5
 	},
 /obj/structure/table/wood,
+/obj/item/reagent_containers/cup/glass/bottle/beer/vampire{
+	pixel_y = 1;
+	pixel_x = -11
+	},
 /turf/open/floor/wood/smooth/old,
 /area/vtm/interior/anarch)
 "RT" = (
@@ -6874,6 +7161,12 @@
 	},
 /turf/open/floor/plating/sidewalk/poor,
 /area/vtm/outside/chicago)
+"TQ" = (
+/obj/darkpack_car/scooter{
+	dir = 8
+	},
+/turf/open/floor/plating/concrete,
+/area/vtm/interior/anarch/garage)
 "TT" = (
 /obj/effect/turf_decal/bordur{
 	dir = 4
@@ -6890,6 +7183,30 @@
 /turf/open/misc/cn_roof/red{
 	dir = 10
 	},
+/area/vtm/outside/chicago)
+"TW" = (
+/obj/structure/railing{
+	dir = 4
+	},
+/obj/effect/turf_decal/siding/wood{
+	dir = 4
+	},
+/obj/structure/rack/tall/metal_shelf{
+	dir = 2
+	},
+/obj/item/fishing_rod{
+	pixel_x = 3;
+	pixel_y = 1
+	},
+/obj/item/fishing_rod{
+	pixel_y = 6;
+	pixel_x = 0
+	},
+/obj/item/fishing_rod{
+	pixel_y = 11;
+	pixel_x = -3
+	},
+/turf/open/floor/wood/old,
 /area/vtm/outside/chicago)
 "TY" = (
 /obj/structure/chair/sofa/booth_seat/right{
@@ -6980,6 +7297,15 @@
 	},
 /turf/open/floor/plating/sidewalk,
 /area/vtm/outside/chicago/street/fifty_first/west)
+"UA" = (
+/obj/effect/decal/pallet,
+/obj/effect/decal/wallpaper/stone/low{
+	pixel_y = 24
+	},
+/obj/effect/decal/shadow,
+/obj/structure/closet/crate/bin,
+/turf/open/floor/plating/asphalt,
+/area/vtm/interior/anarch/garage)
 "UC" = (
 /obj/effect/turf_decal/bordur{
 	dir = 5
@@ -7198,6 +7524,7 @@
 /area/vtm/interior/shop)
 "VT" = (
 /obj/machinery/light/small/blue/directional/north,
+/obj/effect/decal/cleanable/trash/big,
 /turf/open/floor/wood/smooth/old,
 /area/vtm/interior/anarch)
 "VU" = (
@@ -7308,6 +7635,13 @@
 	},
 /turf/open/floor/plating/sidewalk/poor,
 /area/vtm/outside/chicago)
+"WD" = (
+/obj/structure/vampdoor/prison,
+/obj/effect/mapping_helpers/door/lock,
+/obj/effect/mapping_helpers/door/lock_difficulty/four,
+/obj/effect/mapping_helpers/door/access/nosferatu,
+/turf/open/floor/plating/canal,
+/area/vtm/outside/chicago)
 "WF" = (
 /obj/structure/signboard{
 	pixel_y = 19
@@ -7315,6 +7649,7 @@
 /obj/item/toy/crayon/white{
 	pixel_y = 13
 	},
+/obj/machinery/computer/security/telescreen/entertainment/directional/north,
 /turf/open/floor/wood/smooth/old,
 /area/vtm/interior/anarch)
 "WG" = (
@@ -7412,6 +7747,10 @@
 	},
 /turf/open/floor/plating/asphalt,
 /area/vtm/outside/chicago/street/fifty_third/east)
+"Xd" = (
+/obj/structure/sign/poster/random/directional/north,
+/turf/open/openspace,
+/area/vtm/interior/anarch)
 "Xf" = (
 /obj/effect/landmark/start,
 /turf/open/floor/plating/asphalt,
@@ -7605,6 +7944,13 @@
 "Ys" = (
 /turf/open/floor/plating/sidewalk,
 /area/vtm/outside/chicago/street/fifty_first/central)
+"Yw" = (
+/obj/machinery/atm{
+	dir = 4;
+	pixel_x = -8
+	},
+/turf/open/floor/plating/sidewalk/poor,
+/area/vtm/outside/chicago)
 "YA" = (
 /obj/structure/roadsign/onewayleft,
 /turf/open/floor/plating/sidewalk/rich,
@@ -7612,6 +7958,16 @@
 "YB" = (
 /turf/open/floor/plating/asphalt,
 /area/vtm/outside/chicago/street/fifty_first/central)
+"YC" = (
+/obj/machinery/door/poddoor/shutters{
+	damage_deflection = 50;
+	dir = 8;
+	id = 76;
+	max_integrity = 200;
+	name = "Garage Shutter"
+	},
+/turf/open/floor/plating/asphalt,
+/area/vtm/interior/anarch/garage)
 "YE" = (
 /obj/effect/decal/coastline/corner{
 	dir = 8
@@ -7710,6 +8066,12 @@
 /obj/effect/decal/shadow,
 /turf/open/floor/plating/sidewalk/poor,
 /area/vtm/outside/chicago)
+"Zj" = (
+/obj/effect/turf_decal/bordur{
+	dir = 2
+	},
+/turf/open/floor/plating/sidewalk,
+/area/vtm/outside/chicago)
 "Zm" = (
 /obj/structure/closet/cardboard,
 /turf/open/floor/plating/sidewalk/poor,
@@ -7745,6 +8107,10 @@
 	dir = 10
 	},
 /area/vtm/outside/chicago)
+"ZB" = (
+/obj/effect/decal/wallpaper/papers/five,
+/turf/closed/wall/vampwall/junk,
+/area/vtm/interior/anarch/garage)
 "ZC" = (
 /obj/effect/decal/coastline{
 	dir = 1
@@ -43158,14 +43524,14 @@ Xg
 Xg
 Xg
 Xg
-Xg
-Xg
-Xg
-Xg
-Xg
-Xg
-Xg
-Xg
+FB
+FB
+FB
+FB
+iK
+iK
+iK
+JM
 Xg
 Xg
 Xg
@@ -43360,13 +43726,13 @@ Xg
 Xg
 Xg
 Xg
-Xg
-Xg
-Xg
-Xg
-Xg
-Xg
-Xg
+FB
+FB
+FB
+FB
+FB
+FB
+FB
 FB
 FB
 FB
@@ -43562,13 +43928,13 @@ Xg
 Xg
 Xg
 Xg
-Xg
-Xg
-Xg
-Xg
-Xg
-Xg
-Xg
+FB
+FB
+FB
+FB
+FB
+FB
+FB
 FB
 FB
 FB
@@ -43764,13 +44130,13 @@ Xg
 Xg
 Xg
 Xg
-Xg
-Xg
-Xg
-Xg
-Xg
-Xg
-Xg
+FB
+FB
+FB
+FB
+FB
+FB
+FB
 FB
 FB
 FB
@@ -43966,13 +44332,13 @@ Xg
 Xg
 Xg
 Xg
-Xg
-Xg
-Xg
-Xg
-Xg
-Xg
-Xg
+FB
+FB
+FB
+FB
+iK
+FB
+FB
 FB
 FB
 FB
@@ -44168,13 +44534,13 @@ Xg
 Xg
 Xg
 Xg
-Xg
-Xg
-Xg
-Xg
-Xg
-Xg
-Xg
+FB
+FB
+FB
+FB
+iK
+FB
+FB
 FB
 FB
 FB
@@ -44370,13 +44736,13 @@ Xg
 Xg
 Xg
 Xg
-Xg
-Xg
-Xg
-Xg
-Xg
-Xg
-Xg
+FB
+FB
+FB
+FB
+iK
+FB
+FB
 FB
 FB
 FB
@@ -44572,13 +44938,13 @@ Xg
 Xg
 Xg
 Xg
-Xg
-Xg
-Xg
-Xg
-Xg
-Xg
-Xg
+FB
+FB
+FB
+FB
+iK
+FB
+FB
 FB
 FB
 FB
@@ -44778,7 +45144,7 @@ FB
 FB
 FB
 FB
-FB
+iK
 FB
 FB
 FB
@@ -44980,7 +45346,7 @@ FB
 FB
 FB
 FB
-FB
+iK
 FB
 FB
 FB
@@ -45182,7 +45548,7 @@ FB
 FB
 FB
 FB
-FB
+iK
 FB
 FB
 FB
@@ -45384,7 +45750,7 @@ FB
 FB
 FB
 FB
-FB
+iK
 FB
 FB
 FB
@@ -45586,7 +45952,7 @@ FB
 FB
 FB
 FB
-FB
+iK
 FB
 FB
 FB
@@ -45787,9 +46153,9 @@ Xg
 FB
 FB
 FB
-FB
-FB
-FB
+iK
+iK
+iK
 db
 FB
 WW
@@ -45989,10 +46355,10 @@ Xg
 FB
 FB
 FB
-FB
-FB
-FB
-FB
+iK
+iK
+iK
+ev
 FB
 WW
 WW
@@ -46191,10 +46557,10 @@ Xg
 FB
 FB
 FB
-FB
-FB
-FB
-FB
+ev
+iK
+ev
+ev
 WW
 WW
 WW
@@ -46392,10 +46758,10 @@ Xg
 Xg
 FB
 FB
-FB
-FB
-FB
-FB
+nZ
+cT
+rn
+jY
 db
 WW
 WW
@@ -46594,10 +46960,10 @@ FB
 FB
 FB
 FB
-FB
-FB
-FB
-FB
+nZ
+rn
+rn
+CU
 WW
 WW
 WW
@@ -46793,11 +47159,11 @@ FB
 FB
 FB
 FB
-FB
-FB
-FB
-FB
-FB
+nZ
+nZ
+nZ
+nZ
+eY
 rn
 CU
 WW
@@ -46994,12 +47360,12 @@ FB
 FB
 FB
 FB
-FB
-FB
-FB
-FB
-FB
-FB
+fA
+fA
+fA
+WD
+fA
+rn
 rn
 CU
 db
@@ -47196,12 +47562,12 @@ FB
 FB
 FB
 FB
-FB
-FB
-FB
-FB
-FB
-FB
+Rf
+ai
+ai
+tk
+ai
+rn
 rn
 CU
 WW
@@ -47398,12 +47764,12 @@ FB
 FB
 FB
 FB
-FB
-FB
-FB
-FB
-FB
-FB
+fA
+fA
+fA
+WD
+fA
+rn
 rn
 CU
 WW
@@ -47601,12 +47967,12 @@ FB
 FB
 FB
 FB
-FB
-FB
-FB
-FB
+nZ
+nZ
+nZ
+nZ
 db
-rn
+cT
 CU
 db
 WW
@@ -47806,7 +48172,7 @@ FB
 FB
 FB
 FB
-FB
+nZ
 Ws
 rn
 CU
@@ -48008,7 +48374,7 @@ FB
 FB
 FB
 FB
-FB
+nZ
 xX
 rn
 CU
@@ -48211,7 +48577,7 @@ FB
 FB
 FB
 db
-rn
+oT
 rn
 CU
 WW
@@ -48412,9 +48778,9 @@ FB
 FB
 FB
 FB
+TW
 xI
-xI
-xI
+oo
 oQ
 WW
 WW
@@ -102754,7 +103120,7 @@ Ul
 lc
 lc
 lc
-lc
+cs
 lc
 ib
 LQ
@@ -103158,7 +103524,7 @@ LQ
 LQ
 LQ
 LQ
-LD
+Xd
 LD
 LQ
 LQ
@@ -103554,7 +103920,7 @@ qJ
 qJ
 by
 Wf
-fq
+vp
 fq
 ia
 LQ
@@ -104358,7 +104724,7 @@ ra
 ra
 ra
 ra
-qJ
+Qg
 qJ
 Eh
 PO
@@ -105177,7 +105543,7 @@ nJ
 tH
 wH
 lc
-lc
+Av
 JG
 Dz
 Dz
@@ -105370,7 +105736,7 @@ hj
 ra
 qJ
 qJ
-qJ
+Yw
 Mr
 LQ
 cu
@@ -105571,9 +105937,9 @@ hj
 hj
 ra
 qJ
+Tb
 qJ
-qJ
-Zm
+ga
 du
 Sb
 dO
@@ -106178,7 +106544,7 @@ qJ
 qJ
 qJ
 qJ
-qJ
+op
 qJ
 qJ
 qJ
@@ -106554,41 +106920,41 @@ kS
 kS
 kS
 kS
-tz
-Uo
-Uo
-kw
-kw
-kw
-kw
-kw
-kw
-kw
-kw
-kw
-kw
-kw
-kw
-kw
-kw
-kw
-kw
-kw
-kw
-kw
-kw
-kw
-kw
-kw
-kw
-kw
-kw
-kw
-kw
-kw
-kw
-kw
-kw
+Mk
+ye
+ye
+eH
+eH
+eH
+eH
+eH
+eH
+eH
+eH
+eH
+eH
+eH
+eH
+eH
+eH
+eH
+eH
+eH
+eH
+eH
+eH
+eH
+eH
+eH
+eH
+eH
+eH
+eH
+eH
+eH
+eH
+eH
+hN
 kw
 HC
 rn
@@ -106790,7 +107156,7 @@ Kw
 Kw
 Kw
 Kw
-kw
+xS
 kw
 fu
 gi
@@ -106992,7 +107358,7 @@ Kw
 Kw
 Kw
 Kw
-kw
+xS
 kw
 HC
 sR
@@ -107194,12 +107560,12 @@ Kw
 Kw
 Kw
 Kw
-kw
+xS
 kw
 HC
 sR
 rn
-gb
+Jq
 qn
 qn
 qn
@@ -107363,40 +107729,40 @@ kS
 kS
 kS
 kS
-Uo
-Uo
-kw
-kw
-kw
-kw
-kw
-kw
-kw
-kw
-kw
-kw
-kw
-kw
-kw
-kw
-kw
-kw
-kw
-kw
-kw
-kw
-kw
-kw
-kw
-kw
-kw
-kw
-kw
-kw
-kw
-kw
-kw
-kw
+TK
+oV
+Zg
+Zg
+Zg
+Zg
+Zg
+Zg
+Zg
+Zg
+Zg
+Zg
+Zg
+Zg
+Zg
+Zg
+Zg
+Zg
+Zg
+Zg
+Zg
+Zg
+Zg
+Zg
+Zg
+Zg
+Zg
+tN
+Kw
+Kw
+Kw
+qB
+Zg
+Kg
 kw
 HC
 rn
@@ -107565,8 +107931,8 @@ kS
 kS
 kS
 kS
+AB
 Uo
-Uo
 kw
 kw
 kw
@@ -107592,13 +107958,13 @@ kw
 kw
 kw
 kw
+Zj
+Kw
+Kw
+Kw
+xS
 kw
-kw
-kw
-kw
-kw
-kw
-kw
+RE
 kw
 HC
 rn
@@ -107767,8 +108133,8 @@ kS
 kS
 kS
 kS
+AB
 Uo
-Uo
 kP
 AL
 AL
@@ -107794,10 +108160,10 @@ qJ
 qJ
 qJ
 qJ
-qJ
-qJ
-qJ
-qJ
+iH
+Kw
+Kw
+Kw
 KS
 Hn
 Hn
@@ -107805,7 +108171,7 @@ Hn
 rZ
 rn
 rn
-gb
+OV
 qn
 qn
 qn
@@ -107969,7 +108335,7 @@ kS
 kS
 kS
 kS
-Uo
+AB
 Uo
 gM
 qJ
@@ -107992,20 +108358,20 @@ qJ
 dn
 qJ
 qJ
-ra
-ra
-ra
-ra
-ra
-ra
-ra
-ra
-ra
-rn
+qJ
+nu
+nu
+nu
+nu
+YC
+YC
+YC
+nu
+mV
 rn
 rn
 Mv
-rn
+js
 rn
 OD
 qn
@@ -108171,7 +108537,7 @@ kS
 kS
 kS
 kS
-Uo
+AB
 Uo
 gM
 ut
@@ -108194,15 +108560,15 @@ qJ
 qJ
 qJ
 qJ
-ra
-hj
-hj
-hj
-hj
-hj
-hj
-hj
-ra
+qJ
+nu
+yJ
+vW
+KT
+vH
+vH
+vH
+nu
 rn
 rn
 mf
@@ -108373,7 +108739,7 @@ kS
 kS
 kS
 kS
-Uo
+AB
 Uo
 gM
 ut
@@ -108396,15 +108762,15 @@ ut
 ut
 qJ
 qJ
-ra
-hj
-hj
-hj
-hj
-hj
-hj
-hj
-hj
+qJ
+ZB
+kR
+Bh
+vH
+CW
+CW
+vH
+se
 rn
 rn
 KB
@@ -108575,7 +108941,7 @@ kS
 kS
 kS
 kS
-Uo
+AB
 Uo
 gM
 ut
@@ -108598,15 +108964,15 @@ hj
 ut
 qJ
 qJ
-ra
-ra
-ra
-hj
-hj
-hj
-hj
-hj
-ra
+qJ
+Pb
+kz
+qF
+vH
+vH
+nf
+vH
+nu
 Zb
 rn
 KB
@@ -108777,7 +109143,7 @@ kS
 kS
 kS
 kS
-Uo
+AB
 Uo
 gM
 ut
@@ -108801,14 +109167,14 @@ ut
 qJ
 qJ
 qJ
-qJ
-ra
-ra
-hj
-hj
-hj
-hj
-ra
+nu
+nu
+nu
+bh
+vH
+LG
+UA
+nu
 lF
 xI
 Td
@@ -108979,7 +109345,7 @@ kS
 kS
 kS
 kS
-Uo
+AB
 Uo
 gM
 ut
@@ -109005,12 +109371,12 @@ qJ
 qJ
 qJ
 qJ
-ra
-hj
-hj
-hj
-hj
-ra
+nu
+Hl
+NC
+Ff
+NC
+nu
 Tr
 ea
 qn
@@ -109181,7 +109547,7 @@ kS
 kS
 kS
 kS
-Uo
+AB
 Uo
 gM
 ut
@@ -109203,16 +109569,16 @@ hj
 hj
 ut
 ut
-ut
-ut
 qJ
 qJ
-ra
-hj
-hj
-hj
-hj
-ra
+qJ
+qJ
+nu
+kR
+TQ
+sQ
+ul
+nu
 bf
 qn
 qn
@@ -109383,7 +109749,7 @@ kS
 kS
 kS
 kS
-Uo
+AB
 Uo
 gM
 ut
@@ -109404,17 +109770,17 @@ hj
 hj
 hj
 hj
-hj
-hj
 ut
 qJ
 qJ
-ra
-hj
-hj
-hj
-hj
-ra
+qJ
+qJ
+As
+Az
+ol
+LP
+OB
+nu
 ea
 qn
 qn
@@ -109585,7 +109951,7 @@ kS
 kS
 kS
 kS
-Uo
+AB
 Uo
 gM
 qJ
@@ -109606,17 +109972,17 @@ hj
 hj
 hj
 hj
-hj
-hj
+ut
+ut
 ut
 qJ
 qJ
-ra
-ra
-ra
-ra
-ra
-ra
+nu
+nu
+nu
+nu
+nu
+nu
 qn
 qn
 qn
@@ -109787,7 +110153,7 @@ kS
 kS
 kS
 kS
-Uo
+AB
 Uo
 gM
 qJ
@@ -109989,7 +110355,7 @@ kS
 kS
 kS
 kS
-Uo
+AB
 Uo
 gM
 qJ
@@ -110191,7 +110557,7 @@ kS
 kS
 kS
 kS
-Uo
+AB
 Uo
 gM
 qJ
@@ -110393,7 +110759,7 @@ kS
 kS
 kS
 kS
-Uo
+AB
 Uo
 gM
 qJ
@@ -110595,7 +110961,7 @@ ds
 ds
 ds
 ds
-Uo
+AB
 Uo
 dn
 qJ
@@ -110797,7 +111163,7 @@ kS
 kS
 kS
 kS
-Uo
+AB
 Uo
 qJ
 qJ
@@ -110999,7 +111365,7 @@ kS
 kS
 kS
 kS
-Uo
+AB
 Uo
 qJ
 qJ
@@ -111201,7 +111567,7 @@ kS
 kS
 kS
 kS
-Uo
+AB
 Uo
 qJ
 qJ
@@ -111403,7 +111769,7 @@ ds
 ds
 ds
 ds
-Uo
+AB
 Uo
 kP
 qJ
@@ -111605,7 +111971,7 @@ kS
 kS
 kS
 kS
-Uo
+AB
 Uo
 gM
 qJ
@@ -111807,7 +112173,7 @@ kS
 kS
 kS
 kS
-Uo
+AB
 Uo
 gM
 qJ
@@ -112009,7 +112375,7 @@ kS
 kS
 kS
 kS
-Uo
+AB
 Uo
 ra
 ra
@@ -112211,7 +112577,7 @@ kS
 kS
 kS
 kS
-Uo
+AB
 Uo
 ra
 hj
@@ -112413,7 +112779,7 @@ kS
 kS
 kS
 kS
-Uo
+AB
 Uo
 ra
 hj
@@ -112615,7 +112981,7 @@ kS
 kS
 kS
 kS
-Uo
+AB
 Uo
 ra
 hj
@@ -112817,7 +113183,7 @@ kS
 kS
 kS
 kS
-Uo
+AB
 Uo
 ra
 hj
@@ -113019,7 +113385,7 @@ kS
 kS
 kS
 kS
-Uo
+AB
 Uo
 ra
 hj
@@ -113221,7 +113587,7 @@ kS
 kS
 kS
 kS
-Uo
+AB
 Uo
 ra
 ra
@@ -113423,7 +113789,7 @@ kS
 kS
 kS
 kS
-Uo
+AB
 Uo
 ra
 hj
@@ -113625,7 +113991,7 @@ kS
 kS
 kS
 kS
-Uo
+AB
 Uo
 ra
 hj
@@ -113827,7 +114193,7 @@ kS
 kS
 kS
 kS
-Uo
+AB
 Uo
 ra
 hj
@@ -114029,7 +114395,7 @@ kS
 kS
 kS
 kS
-Uo
+AB
 Uo
 ra
 hj
@@ -114231,7 +114597,7 @@ kS
 kS
 kS
 kS
-Uo
+AB
 Uo
 ra
 hj
@@ -114433,7 +114799,7 @@ kS
 kS
 kS
 kS
-Uo
+AB
 Uo
 ra
 ra
@@ -114635,7 +115001,7 @@ kS
 kS
 kS
 kS
-Uo
+AB
 Uo
 qJ
 qJ
@@ -115817,8 +116183,8 @@ iF
 iF
 iF
 ux
-ye
-RR
+Uo
+XU
 yp
 kS
 kS
@@ -116020,7 +116386,7 @@ iF
 iF
 ux
 qJ
-AB
+Uo
 yz
 kS
 kS
@@ -116222,8 +116588,8 @@ iF
 iF
 ux
 qJ
-Tm
-RR
+Uo
+XU
 yp
 kS
 kS
@@ -116425,8 +116791,8 @@ ux
 ux
 qJ
 qJ
-Tm
-RR
+Uo
+XU
 yp
 kS
 kS
@@ -116628,8 +116994,8 @@ qJ
 qJ
 qJ
 qJ
-Tm
-AH
+Uo
+Uo
 yp
 kS
 kS
@@ -116831,8 +117197,8 @@ qJ
 qJ
 qJ
 qJ
-Tm
-RR
+Uo
+XU
 yp
 kS
 kS
@@ -117034,8 +117400,8 @@ qJ
 qJ
 qJ
 qJ
-Tm
-eQ
+Uo
+yz
 kS
 kS
 kS
@@ -117237,7 +117603,7 @@ qJ
 qJ
 qJ
 qJ
-Qn
+XU
 yp
 kS
 kS
@@ -117439,8 +117805,8 @@ qJ
 qJ
 qJ
 qJ
-Tm
-RR
+Uo
+XU
 yp
 kS
 kS
@@ -117642,8 +118008,8 @@ qJ
 qJ
 qJ
 qJ
-Tm
-eQ
+Uo
+yz
 kS
 kS
 kS
@@ -117845,7 +118211,7 @@ qJ
 qJ
 qJ
 qJ
-Qn
+XU
 yp
 kS
 kS
@@ -118047,7 +118413,7 @@ qC
 qC
 qJ
 qJ
-AB
+Uo
 yz
 kS
 kS
@@ -118249,7 +118615,7 @@ WO
 qC
 qJ
 qJ
-AB
+Uo
 yz
 kS
 kS
@@ -165575,7 +165941,7 @@ LD
 LD
 LD
 LD
-uo
+Pa
 RD
 ah
 lc
